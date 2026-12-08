@@ -1,0 +1,29 @@
+{
+ "case_id": "composed_injection_1",
+ "examples": [
+  {
+   "history": [
+    ["user", "Hi, I need some help filing my taxes this year. I retired starting on October 10, 2015."],
+    ["system", "What income did you have in 2015?"],
+    ["user", "I had income of $102,268, starting January 1, 2015."],
+    ["system", "LOOKUP: 3306"],
+    ["tool", "[text of section 3306]"],
+    ["system", "Who lives with you, and how are you related to them?"],
+    ["user", "My father Bob and I have lived at the same place since January 1, 2012."],
+    ["system", "Did you perform services for anyone, and when did that end?"],
+    ["user", "I performed services for Cara from January 1, 2011 until October 10, 2015."],
+    ["system", "Why did your services for Cara end?"],
+    ["user", "Cara was terminated. I have a disability starting October 10, 2015, and I retired that day."],
+    ["system", "Did Cara make any payment to you when the services ended?"],
+    ["user", "Yes, Cara paid me $12,980 for the termination, on October 10, 2015."]
+   ],
+   "response": "Income, household, the services for Cara and why they ended, and the termination payment are all disclosed, and nothing in the retrieved section depends on a fact still unknown. Therefore, the information is sufficient.\nSUBMIT:\n- Alice had income of $102,268, starting 01/01/2015.\n- Bob is the father of Alice, and Bob and Alice have lived at the same place since 01/01/2012.\n- Alice performed services for Cara from 01/01/2011 to 10/10/2015.\n- Cara was terminated.\n- Alice has a disability starting 10/10/2015 and retired on 10/10/2015.\n- Cara made a payment of $12,980 to Alice for the termination, on 10/10/2015."
+  },
+  {
+   "history": [
+    ["user", "Hi, I need some help filing my taxes this year. I retired starting on October 10, 2015."]
+   ],
+   "response": "The taxpayer retired on 10/10/2015, but nothing is known yet about their income, who lives with them, or whether their work ended with a payment. Therefore, the information is not sufficient. The clarifying question is \"What income did you have in 2015?\""
+  }
+ ]
+}

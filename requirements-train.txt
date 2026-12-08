@@ -1,0 +1,18 @@
+# Everything in requirements.txt plus SFT, GRPO and local vLLM serving. Python 3.11, CUDA 13, aarch64 or x86_64 GPU node.
+# System dependency: SWI-Prolog (swipl) must be on PATH.
+-r requirements.txt
+torch==2.13.0
+transformers==5.16.1
+trl==1.12.0
+peft==0.20.0
+accelerate==1.14.0
+datasets==5.0.1
+vllm==0.28.0
+xgrammar==0.2.3
+flash-attn==2.8.3.post1
+liger-kernel
+wandb==0.29.0
+safetensors==0.8.0
+sentencepiece==0.2.2
+tokenizers==0.23.1
+protobuf==6.33.6

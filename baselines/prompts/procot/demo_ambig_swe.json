@@ -1,0 +1,21 @@
+{
+ "case_id": "astropy__astropy-13236",
+ "examples": [
+  {
+   "history": [
+    ["user", "The issue discusses the potential removal of an automatic transformation process that converts structured numpy arrays into a specific mixin class when added to a table. The current behavior is questioned in light of recent updates, and a proposal is made to change this behavior in future versions, with a warning to users about the upcoming change."],
+    ["system", "LOOKUP: Table._convert_data_to_col"],
+    ["tool", "[code of Table._convert_data_to_col in astropy/table/table.py]"],
+    ["system", "What should the warning tell users, and what should happen in the future version?"],
+    ["user", "Add a FutureWarning telling the user to wrap the structured array in `Column`; in 5.2 the structured array will be added as a `Column`."]
+   ],
+   "response": "The code shows where structured arrays are converted, and the reporter has said what the warning must say and what the future behavior is. Therefore, the information is sufficient.\nSUBMIT:\n- The interim behavior should emit a FutureWarning telling users to wrap the structured array in `Column`, because in 5.2 it will be added as a `Column`.\n- `Table._convert_data_to_col` in astropy/table/table.py records whether the input is a mixin with `self._is_mixin_for_table(data)` before conversion.\n- When the data is a mixin, it is copied according to `copy` and returned directly instead of building a regular column.\n- Other inputs are built with `col_cls(name=name, data=data, dtype=dtype, copy=copy, copy_indices=self._init_indices)`.\n- The change belongs in `Table._convert_data_to_col` in astropy/table/table.py."
+  },
+  {
+   "history": [
+    ["user", "The issue discusses the potential removal of an automatic transformation process that converts structured numpy arrays into a specific mixin class when added to a table. The current behavior is questioned in light of recent updates, and a proposal is made to change this behavior in future versions, with a warning to users about the upcoming change."]
+   ],
+   "response": "The summary says structured arrays should stop being converted to a mixin and that users should be warned, but not what the warning should say or when the behavior changes, and I have not seen where the conversion happens. Therefore, the information is not sufficient. The clarifying question is \"What should the warning tell users to do instead?\""
+  }
+ ]
+}

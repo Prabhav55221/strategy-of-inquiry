@@ -1,0 +1,1275 @@
+{
+ "case_0": {
+  "opener": "I'm a 22-year-old man, and I have painful sores on my penis.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_1": {
+  "opener": "I'm a 51-year-old white man, and I've had a painful rash on my fingers that keeps coming back for 2 years.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_2": {
+  "opener": "My 8-year-old son keeps getting spots on his skin. This is the third time in 4 months I've brought him in.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_3": {
+  "opener": "I'm a 24-year-old white woman, a grad student. I have patches of red bumps and pus pimples around my mouth, on my chin, and between my eyebrows.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_4": {
+  "opener": "I'm a 20-year-old woman, and I have a round, light-colored spot on my right cheek.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_5": {
+  "opener": "I'm a 29-year-old woman, and I've had some skin lesions for several months.",
+  "seeds": [
+   "p1",
+   "p4"
+  ]
+ },
+ "case_6": {
+  "opener": "I'm a 22-year-old woman, and I've had an itchy rash on my leg for 4 weeks.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_7": {
+  "opener": "I'm a 62-year-old African American man. I'm new here and I'd like to get my skin checked.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_8": {
+  "opener": "I'm a 60-year-old man, and I have a hard, horn-like growth sticking out of the skin on top of my head.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_9": {
+  "opener": "I'm a 43-year-old African American woman, and I have irritated sores in the skin folds of my belly.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_10": {
+  "opener": "I'm a 20-year-old man, and I have bruises and blisters on my back, the backs of my legs, and my buttocks.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_11": {
+  "opener": "My 6-year-old son has dry, scaly skin.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_12": {
+  "opener": "My 7-year-old son has had a rash for 3 weeks.",
+  "seeds": [
+   "p1",
+   "p4"
+  ]
+ },
+ "case_13": {
+  "opener": "I'm a 24-year-old Caucasian woman, and I keep getting inflamed pimples and lumps that come and go.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_14": {
+  "opener": "My 15-month-old son has had blistering skin since he was born.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_15": {
+  "opener": "I'm a 71-year-old Caucasian man, and I've had spots on my skin getting worse for 4 days.",
+  "seeds": [
+   "p1",
+   "p5"
+  ]
+ },
+ "case_16": {
+  "opener": "I'm a 37-year-old man, and I have an itchy rash on my right hand.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_17": {
+  "opener": "I'm a 46-year-old woman here for a checkup, and I have a spot on my left arm.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_18": {
+  "opener": "I'm a 38-year-old African American woman, and I have spots on my torso and arms.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_19": {
+  "opener": "I'm a 21-year-old man, and I'm here to continue my acne treatment.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_20": {
+  "opener": "I'm a 53-year-old woman, and I have a rash on my left leg.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_21": {
+  "opener": "My 6-month-old baby has had red bumps on the soles of both feet and between the toes for 2 weeks.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_22": {
+  "opener": "I'm a 42-year-old man, and I've had a stabbing headache on the right side for four days.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_23": {
+  "opener": "I'm a 12-year-old Hispanic girl, and my nails have looked bad for 6 months.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_24": {
+  "opener": "My 1-year-old son has a yellow-orange, L-shaped bald patch in front of his left ear.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_25": {
+  "opener": "My 8-year-old son has had a fever for 3 days.",
+  "seeds": [
+   "p1",
+   "p3",
+   "p4"
+  ]
+ },
+ "case_26": {
+  "opener": "I'm a 13-year-old boy, and I have red, itchy, sometimes painful bumps on my fingers.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_27": {
+  "opener": "I'm a 52-year-old Hispanic woman, and I've had a rash on both shins for 3 years.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_28": {
+  "opener": "I'm a 13-year-old girl, and I've had a dark spot on my finger for a month.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_29": {
+  "opener": "I'm a 72-year-old man, and I have a really itchy rash on my belly and chest.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_30": {
+  "opener": "I'm a 38-year-old woman, and I've had a very itchy rash for a year.",
+  "seeds": [
+   "p1",
+   "p3",
+   "p4"
+  ]
+ },
+ "case_31": {
+  "opener": "I'm a 19-year-old woman, and I've had a rash for several years that keeps getting worse.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_32": {
+  "opener": "I'm a 35-year-old woman, and I was sent here about a rash in both armpits.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_33": {
+  "opener": "My 3-day-old son started getting blisters and raw spots on his skin yesterday.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_34": {
+  "opener": "I'm a 44-year-old woman, and I'm here for my yearly full skin check.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_35": {
+  "opener": "I'm a 79-year-old white man, and I'm here for my regular skin check.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_36": {
+  "opener": "I'm a 61-year-old woman, and I'm worried about a white patch on my left breast.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_37": {
+  "opener": "I'm a 56-year-old man, and I have itchy bumps all over.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_38": {
+  "opener": "I'm a 34-year-old man, and I have an itchy rash.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_39": {
+  "opener": "I'm a 62-year-old man, and I'm here for a follow-up on my psoriasis treatment.",
+  "seeds": [
+   "p1",
+   "p5",
+   "p6"
+  ]
+ },
+ "case_40": {
+  "opener": "I'm here with my 13-month-old son. His eczema has been spreading on his chest and arms.",
+  "seeds": [
+   "p1",
+   "p2",
+   "p3"
+  ]
+ },
+ "case_41": {
+  "opener": "I'm a healthy 30-year-old Hispanic woman, and my face has been slowly changing shape since I was little.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_42": {
+  "opener": "I'm a healthy 45-year-old woman, and I've had a small bump for several months.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_43": {
+  "opener": "I'm a 32-year-old white woman, and I have itchy patches on my skin.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_44": {
+  "opener": "I'm a 30-year-old man, and I've had a bump for 3 years.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_45": {
+  "opener": "I'm a 45-year-old woman, and I have a sore on my right leg.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_46": {
+  "opener": "I'm a 60-year-old man, and I have fast-growing spots on my face, trunk, armpits, skin folds, and groin.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_47": {
+  "opener": "I'm a 13-year-old girl, and I have a lump on my forearm.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_48": {
+  "opener": "I'm a 62-year-old man, and I'm here for a full-body skin check.",
+  "seeds": [
+   "p1",
+   "p5"
+  ]
+ },
+ "case_49": {
+  "opener": "I'm a 16-year-old girl, and I have a reddish spot under the tip of my thumbnail.",
+  "seeds": [
+   "p2",
+   "p3"
+  ]
+ },
+ "case_50": {
+  "opener": "I'm a healthy 15-year-old girl, and I have a spot on my back.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_51": {
+  "opener": "I'm a 28-year-old woman, and I have a bump that keeps getting bigger.",
+  "seeds": [
+   "p1",
+   "p4",
+   "p6"
+  ]
+ },
+ "case_52": {
+  "opener": "My 12-month-old daughter has a spot on her skin. I first noticed it about 6 months ago.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_53": {
+  "opener": "I'm a 60-year-old man, and my right middle fingernail has turned green.",
+  "seeds": [
+   "p2",
+   "p4"
+  ]
+ },
+ "case_54": {
+  "opener": "I'm a 43-year-old man, an elementary school teacher, and a rash started on my left thigh about 4 months ago.",
+  "seeds": [
+   "p1",
+   "p2",
+   "p3"
+  ]
+ },
+ "case_55": {
+  "opener": "I'm a 50-year-old woman, and I've had a painful rash for 5 days that keeps getting worse.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_56": {
+  "opener": "My 7-month-old son has had a rash around his mouth, his bottom, and his hands and feet for 2 months.",
+  "seeds": [
+   "p1",
+   "p6"
+  ]
+ },
+ "case_57": {
+  "opener": "I'm a 64-year-old woman, and I've had a bump near my left eyebrow that's been slowly growing for 6 months.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_58": {
+  "opener": "I'm here with my 1-year-old son. He has only a little thin, wispy hair on his head.",
+  "seeds": [
+   "p2",
+   "p3"
+  ]
+ },
+ "case_59": {
+  "opener": "I'm 48, and my left breast has changed shape over the past 15 months.",
+  "seeds": [
+   "p1",
+   "p5"
+  ]
+ },
+ "case_60": {
+  "opener": "I'm a 25-year-old man, and I have an itchy rash on my feet.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_61": {
+  "opener": "I'm a 55-year-old black man, and I've been getting fine wrinkles.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_62": {
+  "opener": "I'm a 26-year-old African American man, and I have a growth on my left foot.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_63": {
+  "opener": "I'm a 50-year-old African American woman, and I have painless bruises on my leg.",
+  "seeds": [
+   "p1",
+   "p2",
+   "p3"
+  ]
+ },
+ "case_64": {
+  "opener": "I'm a 68-year-old man, and I've had an itchy, burning rash on my legs for 4 months.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_65": {
+  "opener": "I'm an older man, and I have brown spots on my lips that don't bother me.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_66": {
+  "opener": "I'm a 42-year-old man, and I've had a painful, scaly rash for 6 months.",
+  "seeds": [
+   "p1",
+   "p2",
+   "p3"
+  ]
+ },
+ "case_67": {
+  "opener": "I'm a 68-year-old man, and some of my skin has been thickening.",
+  "seeds": [
+   "p1",
+   "p3",
+   "p6"
+  ]
+ },
+ "case_68": {
+  "opener": "My 4-year-old son has had a rash for 3 months.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_69": {
+  "opener": "I'm a 35-year-old African American man, and I've had itchy spots on my penis for 3 months.",
+  "seeds": [
+   "p1",
+   "p2",
+   "p3"
+  ]
+ },
+ "case_70": {
+  "opener": "I'm a 50-year-old woman, and my skin has been getting darker.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_71": {
+  "opener": "I'm a 61-year-old woman, and I've had a bump on the front of my left knee for 7 months.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_72": {
+  "opener": "I'm a 65-year-old man, and I have a rash on my back that keeps coming back.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_73": {
+  "opener": "I'm a 22-year-old woman, and the skin on my neck and arms has been changing.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_74": {
+  "opener": "I'm a 47-year-old woman, and over the past several months the skin on my hands, forearms, and face has been getting thicker.",
+  "seeds": [
+   "p1",
+   "p4"
+  ]
+ },
+ "case_75": {
+  "opener": "I'm a 15-year-old Black boy, and I've had light spots on my back for a year.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_76": {
+  "opener": "I'm a 60-year-old Black woman, and I've had a rash for about a month. It doesn't itch.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_77": {
+  "opener": "I'm a 64-year-old man, and I have a spot on the left side of my nose.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_78": {
+  "opener": "I'm a 54-year-old woman, and I've had a rash that comes and goes for a year.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_79": {
+  "opener": "I'm a 42-year-old Hispanic man, and I've had a rash on my face, chest, and arms for 2 months.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_80": {
+  "opener": "My 6-year-old daughter has had a rash for a year.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_81": {
+  "opener": "I'm a 15-year-old girl, and I've had patches of hair loss on my scalp for 6 months.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_82": {
+  "opener": "I'm a 65-year-old man, and I have a tender, oozing lump on my right palm.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_83": {
+  "opener": "I'm a 33-year-old man, and I've had spots on my skin for 5 months.",
+  "seeds": [
+   "p1",
+   "p4"
+  ]
+ },
+ "case_84": {
+  "opener": "I'm a 61-year-old man, and I've had spots on my hands and arms for 7 months.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_85": {
+  "opener": "I'm a 32-year-old woman, and I have an itchy rash.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_86": {
+  "opener": "I'm a 35-year-old woman, and the skin around my fingernails got inflamed 5 months ago.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_87": {
+  "opener": "I'm a 42-year-old woman, and my finger has looked strange for a while.",
+  "seeds": [
+   "p1",
+   "p5"
+  ]
+ },
+ "case_88": {
+  "opener": "I'm a 50-year-old woman, and a bunch of spots just showed up on my buttocks and legs.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_89": {
+  "opener": "I'm a 70-year-old white man, and I hurt my foot recently.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_90": {
+  "opener": "I'm 35, and I have a rough, warty patch on my left upper arm.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_91": {
+  "opener": "I'm a 45-year-old woman, and the blood vessels on my tongue are getting bigger.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_92": {
+  "opener": "I'm a 12-year-old boy, and I've had a brown patch on my chest for 2 years.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_93": {
+  "opener": "I'm a 28-year-old Black man, and the skin on my back and chest has been discolored for 2 years.",
+  "seeds": [
+   "p1",
+   "p2",
+   "p3"
+  ]
+ },
+ "case_94": {
+  "opener": "I'm a 45-year-old woman, and I have oval-shaped spots on my arms.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_95": {
+  "opener": "My 8-year-old son has had a rash for 2 months.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_96": {
+  "opener": "I'm a 53-year-old man, and I have sores and scarred, thick patches on both of my legs.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_97": {
+  "opener": "I'm a 48-year-old white man, and I have scaly spots on my skin.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_98": {
+  "opener": "I'm 15, and I have a rash on my upper back. It doesn't bother me.",
+  "seeds": [
+   "p1",
+   "p5"
+  ]
+ },
+ "case_99": {
+  "opener": "My 8-year-old son's nails keep getting worse.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_100": {
+  "opener": "I'm a 54-year-old woman, and my hair has been slowly thinning for 2 years.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_101": {
+  "opener": "I'm a 20-year-old man, and I've been losing hair for 2 months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_102": {
+  "opener": "I'm a 45-year-old woman, and I've had tender bumps on my shins for 3 months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_103": {
+  "opener": "I'm a 70-year-old man, and I've had a growth on my right cheek for a year that won't heal.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_104": {
+  "opener": "My 8-year-old son has had itchy blisters on his ears for a week.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_105": {
+  "opener": "I'm a 67-year-old man, and I've been itching nonstop for 6 months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_106": {
+  "opener": "I'm a 34-year-old woman, and I have scaly spots on my palms and soles.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_107": {
+  "opener": "I'm a 25-year-old man, and my underarms have been discolored for 6 months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_109": {
+  "opener": "My 2-month-old son has a diaper rash.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_110": {
+  "opener": "I'm a 25-year-old man, and for 2 years I've had itchy red patches with silvery scales on my elbows, knees, and buttocks.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_111": {
+  "opener": "I'm a 60-year-old woman, and I've had a painful sore on my right leg for 4 months that won't heal.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_113": {
+  "opener": "I'm a 12-year-old girl, and my lips are crusted with blood.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_114": {
+  "opener": "I'm a 16-year-old boy, and I keep getting more small, smooth, skin-colored bumps around my nose.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_115": {
+  "opener": "I'm a 40-year-old woman, and I've had scaly bumps on my scalp for 10 years.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_116": {
+  "opener": "I'm a 30-year-old woman, and I have itchy spots on my arms and legs.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_117": {
+  "opener": "I'm a 40-year-old woman, and for 2 years I've had a rash on my nose and cheeks that keeps coming back.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_118": {
+  "opener": "I'm a 22-year-old man, and I've had a rash of bumps around my hair follicles for 2 weeks.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_119": {
+  "opener": "My 5-year-old daughter has a patch on her left leg.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_120": {
+  "opener": "I'm a 12-year-old boy, and over the past few months I've been getting new red bumps on my chest, arms, and legs.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_121": {
+  "opener": "My 6-month-old son has had dents in the skin on his arms and legs for a few months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_122": {
+  "opener": "I'm a 34-year-old woman, and I have a painful red spot on my left shoulder that started about 4 years ago.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_123": {
+  "opener": "I'm a 45-year-old man with knee pain and high blood pressure, and I get dark spots on my lower lip and hands whenever I take certain pills.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_125": {
+  "opener": "I'm a 13-year-old girl, and I have a light patch in both elbow creases that my mom noticed a few months ago.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_126": {
+  "opener": "I'm a 45-year-old man, and my wife noticed a rash on the back of my left thigh two days ago.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_127": {
+  "opener": "I'm a 54-year-old man in the hospital for an infection in my left lower leg. Four days in, I got a rash on my neck and under my arms that started as small yellow bumps and spread fast.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_128": {
+  "opener": "I'm a 30-year-old man, and I was admitted for a rash that started on my chest and spread to my back, face, and legs.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_129": {
+  "opener": "I'm a 66-year-old woman, and I've had mildly painful, itchy, peeling skin on my chest and back for 4 weeks.",
+  "seeds": [
+   "p1",
+   "p4"
+  ]
+ },
+ "case_130": {
+  "opener": "I'm a 21-year-old woman, and I've had rough, firm bumps on both earlobes since I got them pierced three months ago.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_131": {
+  "opener": "I'm a 35-year-old man, I'm overweight and I smoke, and I've had boils under my arms and in my groin for seven months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_133": {
+  "opener": "I'm a 24-year-old woman, I'm overweight, and the skin around my neck has been getting dark and rough for six months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_134": {
+  "opener": "I'm a 65-year-old African American man, and I have a lot of brown spots on my face. They don't hurt or itch.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_135": {
+  "opener": "My 5-year-old son has spots that started on his belly and spread to his arms and legs.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_136": {
+  "opener": "I'm a 65-year-old woman, and for four months my eyelids have been red and I've had a rash on my neck. It started after I began a new body lotion.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_137": {
+  "opener": "I'm a 53-year-old woman with multiple myeloma, and I have yellow, irritated spots under my eyes.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_138": {
+  "opener": "I'm a 34-year-old woman, and I have a really itchy rash on both lower legs.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_139": {
+  "opener": "I'm a 22-year-old woman, and I noticed a rough brown spot on my left shin while shaving.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_141": {
+  "opener": "My 2-year-old daughter was born with a cleft palate, and she has growths on her face.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_142": {
+  "opener": "I'm a 23-year-old woman, and I think I have a sunburn.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_143": {
+  "opener": "I'm a 16-year-old boy with bad cystic acne. I started isotretinoin 3 weeks ago, and now the painful cysts on my chest and back are getting worse.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_144": {
+  "opener": "My newborn son has dark spots on his head and neck. The nurses noticed them when he was born.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_146": {
+  "opener": "My 5-year-old son has light patches on his face and forearms. We noticed them a few days ago.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_147": {
+  "opener": "I'm a 34-year-old Asian woman, and I have spots under my eyes that have been growing over the past several years.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_148": {
+  "opener": "I'm a 32-year-old man with HIV that isn't well controlled, and I have dark spots on my skin and in my mouth.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_149": {
+  "opener": "My 1-year-old son has had itchy spots on his palms and soles that come and go for 6 months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_150": {
+  "opener": "I'm 14. I had chemo and a stem cell transplant for leukemia, and about a month later I got a rash on my trunk that spread fast to my hands, feet, and ears.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_151": {
+  "opener": "My newborn daughter was born with a bald patch on her head.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_152": {
+  "opener": "I'm a 21-year-old man. I got back from the beach a week ago, and three days ago I noticed a red, worm-like rash on the bottom of my left foot that keeps moving.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_153": {
+  "opener": "I'm a 65-year-old man, and I have tender red spots on my tongue, lips, arms, and chest.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_155": {
+  "opener": "I'm a 66-year-old woman, and I have a slowly growing lump on my right breast.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_156": {
+  "opener": "I'm a healthy 14-year-old boy, and I have a painless black spot on my left hand and arm that keeps growing.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_157": {
+  "opener": "My 6-year-old daughter has had an itchy rash on her arms and legs for 2 months, and she scratches it all day.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_158": {
+  "opener": "I'm 11, I had a brain tumor called medulloblastoma, and I have a lot of moles on my face, neck, arms, and legs.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_160": {
+  "opener": "I'm a 45-year-old woman. I have a rash on my chest, arms and back, and thick skin on my palms and soles.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_161": {
+  "opener": "I'm a 65-year-old man, and I've had spots on my face since I was a teenager. There are more of them now.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_162": {
+  "opener": "My 8-year-old son has had a fever, headache, runny nose, and has felt run down for two days.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_163": {
+  "opener": "I'm a 14-year-old boy, and my cheeks are always red.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_164": {
+  "opener": "I'm a 50-year-old woman, and I've had dark spots on my face for two years.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_165": {
+  "opener": "I'm a 17-year-old boy, and I've had a spot on my neck for several years.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_166": {
+  "opener": "I'm a 56-year-old woman, and I've had a really itchy patch on my right upper back for three years.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_167": {
+  "opener": "My 6-month-old son has a red spot on his left forearm. We noticed it a few weeks after he was born.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_168": {
+  "opener": "I'm a 70-year-old woman on dialysis for kidney failure, and I have a painful rash on my right leg that's been growing for several weeks.",
+  "seeds": [
+   "p1",
+   "p3"
+  ]
+ },
+ "case_169": {
+  "opener": "I'm a healthy 60-year-old woman, and I've had a rash under both breasts for three months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_170": {
+  "opener": "I'm a 29-year-old man, and I've had painful sores on my genitals for 3 months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_171": {
+  "opener": "I'm a 34-year-old man, and I've been itchy all over for the past year.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_172": {
+  "opener": "I'm a 60-year-old woman, and I've had a spot on my left ear for six months that's sometimes tender.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_173": {
+  "opener": "I'm a 68-year-old woman, and I have a spot on my left upper back that's slowly getting bigger.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_174": {
+  "opener": "I'm a 55-year-old man of Jewish descent, and for three months I've had painful sores in my mouth and a few blisters on my arms.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_175": {
+  "opener": "My 7-year-old daughter got a rash on her face three days ago.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_176": {
+  "opener": "My 2-month-old son has a rash.",
+  "seeds": [
+   "p1",
+   "p4"
+  ]
+ },
+ "case_177": {
+  "opener": "My 2-day-old daughter has a rash all over her body.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_178": {
+  "opener": "I'm a 40-year-old woman, and I have spots on my face and my fingers feel stiff.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_179": {
+  "opener": "I'm a 32-year-old woman with Crohn's disease, and I take mesalamine. I've had bumps on my tongue for a few months.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_180": {
+  "opener": "My healthy 12-year-old son has had a rash on his chest and back for 4 days.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_181": {
+  "opener": "My 6-year-old son has a widened aorta, and his skin has been loose since birth and keeps getting worse.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_182": {
+  "opener": "I'm a 50-year-old African American man with high blood pressure, and I have light spots on my legs that I first noticed a year ago.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_184": {
+  "opener": "My 6-month-old son has fevers, trouble feeding, and peeling skin.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_185": {
+  "opener": "My 7-month-old daughter has a rash, and her hands and feet are swollen.",
+  "seeds": [
+   "p1",
+   "p2"
+  ]
+ },
+ "case_186": {
+  "opener": "I'm a healthy 34-year-old woman, and I've had a bump on my left middle finger for nine months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_187": {
+  "opener": "I'm a 43-year-old woman, and I've been losing hair along the front of my scalp for the past year.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_188": {
+  "opener": "I'm a 45-year-old man, I was just diagnosed with athlete's foot, and I've had a slightly itchy rash on my thigh and buttock for five days.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_189": {
+  "opener": "My 6-year-old daughter has eczema, and now she has a rash on her right lower leg.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_190": {
+  "opener": "I'm a 16-year-old boy with mitral valve prolapse, and my skin is loose.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_191": {
+  "opener": "I'm a 30-year-old man, and I've had dark skin on the backs of my thighs for the past month.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_192": {
+  "opener": "I'm a 65-year-old woman with high blood pressure, and I've had a rash for 2 weeks.",
+  "seeds": [
+   "p1",
+   "p5"
+  ]
+ },
+ "case_193": {
+  "opener": "I'm a 61-year-old man, and my toenails are discolored.",
+  "seeds": [
+   "p1",
+   "p4"
+  ]
+ },
+ "case_194": {
+  "opener": "I'm a 72-year-old man, and I've had little red dots on my scrotum for a year. They don't hurt or itch.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_195": {
+  "opener": "I'm a 36-year-old man with Crohn's disease that isn't well controlled, and I have a painful wound on my left lower leg that won't heal.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_196": {
+  "opener": "My 3-year-old daughter has had a rash for two days.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_197": {
+  "opener": "I'm a 35-year-old African American woman, and I've had a painless growth on my tongue for three months.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_198": {
+  "opener": "I'm a 21-year-old man, and I have a painful rash on my right index finger.",
+  "seeds": [
+   "p1"
+  ]
+ },
+ "case_199": {
+  "opener": "I'm a 34-year-old woman with anxiety, and I've had strange grooves on both thumbnails for 4 months.",
+  "seeds": [
+   "p1"
+  ]
+ }
+}

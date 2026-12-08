@@ -1,0 +1,8 @@
+# Agents, environments, evaluation, baselines, results and plots. Python 3.11.
+# System dependency: SWI-Prolog (swipl) must be on PATH for the SARA-Ask solver (scoring and the GRPO reward).
+openai==3.6.0
+python-dotenv==1.2.3
+requests==2.34.2
+numpy==2.3.5
+pandas==3.0.5
+matplotlib==3.11.1

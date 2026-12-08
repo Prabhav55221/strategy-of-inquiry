@@ -1,0 +1,11 @@
+data/
+results/
+logs/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+*.egg-info/
+wandb/
+.streamlit/
